@@ -1,0 +1,184 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  background-color: #004797;
+  border-bottom: 2px solid orangered;
+}
+
+.header-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;           
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo img {
+  display: block;
+}
+
+/* SEARCH */
+.search {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.search .search-bar {
+  width: 100%;
+  max-width: 480px;          
+  height: 40px;
+  padding: 0 12px;           
+  border-radius: 8px;
+  border: 1px solid #004797; 
+  outline: none;
+}
+
+/* ICONOS */
+.header-icons {
+  display: flex;
+  gap: 40px;
+}
+
+.icon-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  font-size: 12px;
+}
+
+.icon-item p {
+  margin: 2px 0 0;           
+  font-size: 12px;
+  color: white;
+}
+
+/* NAV */
+.nav-bar {
+  background: #fff;
+  height: 32px;             
+  display: flex;
+  align-items: center;
+}
+
+.nav-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.nav-list li {
+  display: flex;
+  align-items: center;
+}
+
+.nav-list a {
+  font-size: 15px;
+  text-decoration: none;
+  line-height: 1;            
+  display: inline-flex;    
+  align-items: center;       
+  margin-left: 0;
+  white-space: nowrap;       
+}
+
+.nav-list li::after {
+  content: "";
+  width: 1px;
+  height: 14px;
+  background: #000;
+  margin: 0 12px;
+}
+
+.nav-list li:last-child::after {
+  content: none;
+}
+
+.hero {
+  background-color: #db2001;
+  height: 65vh;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 1280px;
+
+  background-image: url("https://cdn.dam.alkosto.com/ecommerce/events/Alkosto/Hipernavidad/ak-fondo-hiper-navidad-desk-2.webp");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: top;
+
+}
+
+.cards-container{
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 24px;
+
+}
+
+.cards{
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  
+
+
+  display: grid;
+  grid-template-columns: repeat(12, 0.5fr);
+  gap: 16px;
+  list-style: none;
+}
+
+.card {
+  background-color: white;
+  border-top: 1px solid orangered;
+  border-left: 1px solid orangered;
+  border-right: 1px solid orangered;
+  
+}
+
+.card a{
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-text{
+  
+  color: white;
+
+}
+
+
